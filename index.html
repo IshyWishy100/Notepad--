@@ -31,7 +31,8 @@
     <script>
         const pad = document.getElementById("notepad");
         
-        //Texts to write
+        //======= Texts to choose from =======
+        //To be or not to be hamlet monolgue
         const hamlet_src = `To be, or not to be, that is the question:
 Whether 'tis nobler in the mind to suffer
 The slings and arrows of outrageous fortune,
@@ -65,7 +66,9 @@ Is sicklied o'er with the pale cast of thought,
 And enterprises of great pith and moment
 With this regard their currents turn awry
 And lose the name of action.`
+        //ALL HAIL KING GUAC
         const guac_src = "ALL HAIL KING GUAC ALL HAIL KING GUAC ALL HAIL KING GUAC ALL HAIL KING GUAC ALL HAIL KING GUAC ALL HAIL KING GUAC ALL HAIL KING GUAC ALL HAIL KING GUAC ALL HAIL KING GUAC ALL HAIL KING GUAC ALL HAIL KING GUAC ALL HAIL KING GUAC ALL HAIL KING GUAC ALL HAIL KING GUAC ALL HAIL KING GUAC ALL HAIL KING GUAC ALL HAIL KING GUAC ALL HAIL KING GUAC ALL HAIL KING GUAC ALL HAIL KING GUAC ALL HAIL KING GUAC ALL HAIL KING GUAC ALL HAIL KING GUAC ALL HAIL KING GUAC ALL HAIL KING GUAC ALL HAIL KING GUAC ALL HAIL KING GUAC ALL HAIL KING GUAC ALL HAIL KING GUAC ALL HAIL KING GUAC ALL HAIL KING GUAC ALL HAIL KING GUAC ALL HAIL KING GUAC ALL HAIL KING GUAC ALL HAIL KING GUAC ALL HAIL KING GUAC ALL HAIL KING GUAC ALL HAIL KING GUAC ALL HAIL KING GUAC ALL HAIL KING GUAC ALL HAIL KING GUAC ALL HAIL KING GUAC ALL HAIL KING GUAC ALL HAIL KING GUAC ALL HAIL KING GUAC ALL HAIL KING GUAC ALL HAIL KING GUAC ALL HAIL KING GUAC ALL HAIL KING GUAC ALL HAIL KING GUAC ALL HAIL KING GUAC ALL HAIL KING GUAC ALL HAIL KING GUAC ALL HAIL KING GUAC ALL HAIL KING GUAC ALL HAIL KING GUAC ALL HAIL KING GUAC ALL HAIL KING GUAC ALL HAIL KING GUAC ALL HAIL KING GUAC ALL HAIL KING GUAC ALL HAIL KING GUAC ALL HAIL KING GUAC ALL HAIL KING GUAC ALL HAIL KING GUAC ALL HAIL KING GUAC ALL HAIL KING GUAC ALL HAIL KING GUAC ALL HAIL KING GUAC ALL HAIL KING GUAC ALL HAIL KING GUAC ALL HAIL KING GUAC ALL HAIL KING GUAC ALL HAIL KING GUAC ALL HAIL KING GUAC ALL HAIL KING GUAC ALL HAIL KING GUAC ALL HAIL KING GUAC ALL HAIL KING GUAC ALL HAIL KING GUAC ALL HAIL KING GUAC ALL HAIL KING GUAC ALL HAIL KING GUAC ALL HAIL KING GUAC ALL HAIL KING GUAC ALL HAIL KING GUAC ALL HAIL KING GUAC ALL HAIL KING GUAC ALL HAIL KING GUAC ALL HAIL KING GUAC ALL HAIL KING GUAC ALL HAIL KING GUAC ALL HAIL KING GUAC ALL HAIL KING GUAC ALL HAIL KING GUAC ALL HAIL KING GUAC ALL HAIL KING GUAC ALL HAIL KING GUAC ALL HAIL KING GUAC ALL HAIL KING GUAC ALL HAIL KING GUAC ALL HAIL KING GUAC ALL HAIL KING GUAC ALL HAIL KING GUAC ALL HAIL KING GUAC ALL HAIL KING GUAC ALL HAIL KING GUAC ALL HAIL KING GUAC ALL HAIL KING GUAC ALL HAIL KING GUAC ALL HAIL KING GUAC ALL HAIL KING GUAC ALL HAIL KING GUAC ALL HAIL KING GUAC ALL HAIL KING GUAC ALL HAIL KING GUAC ALL HAIL KING GUAC ALL HAIL KING GUAC ALL HAIL KING GUAC ALL HAIL KING GUAC ALL HAIL KING GUAC ALL HAIL KING GUAC ALL HAIL KING GUAC ALL HAIL KING GUAC ALL HAIL KING GUAC ALL HAIL KING GUAC ALL HAIL KING GUAC ALL HAIL KING GUAC ALL HAIL KING GUAC ALL HAIL KING GUAC ALL HAIL KING GUAC ALL HAIL KING GUAC ALL HAIL KING GUAC ALL HAIL KING GUAC ALL HAIL KING GUAC ALL HAIL KING GUAC ALL HAIL KING GUAC ALL HAIL KING GUAC ALL HAIL KING GUAC ALL HAIL KING GUAC ALL HAIL KING GUAC ALL HAIL KING GUAC ALL HAIL KING GUAC ALL HAIL KING GUAC ALL HAIL KING GUAC ALL HAIL KING GUAC ALL HAIL KING GUAC ALL HAIL KING GUAC ALL HAIL KING GUAC ALL HAIL KING GUAC ALL HAIL KING GUAC ALL HAIL KING GUAC ALL HAIL KING GUAC ALL HAIL KING GUAC ALL HAIL KING GUAC ALL HAIL KING GUAC ALL HAIL KING GUAC ALL HAIL KING GUAC ALL HAIL KING GUAC ALL HAIL KING GUAC ALL HAIL KING GUAC ALL HAIL KING GUAC ALL HAIL KING GUAC ALL HAIL KING GUAC ALL HAIL KING GUAC ALL HAIL KING GUAC ALL HAIL KING GUAC ALL HAIL KING GUAC ALL HAIL KING GUAC ALL HAIL KING GUAC ALL HAIL KING GUAC ALL HAIL KING GUAC ALL HAIL KING GUAC ALL HAIL KING GUAC ALL HAIL KING GUAC ALL HAIL KING GUAC ALL HAIL KING GUAC ALL HAIL KING GUAC ALL HAIL KING GUAC ALL HAIL KING GUAC ALL HAIL KING GUAC ALL HAIL KING GUAC ALL HAIL KING GUAC ALL HAIL KING GUAC ALL HAIL KING GUAC ALL HAIL KING GUAC ALL HAIL KING GUAC ALL HAIL KING GUAC"
+        //The minecraft end poem
         const poem_src = `I see the player you mean.
 
 PLAYERNAME?
@@ -217,6 +220,7 @@ And the game was over and the player woke up from the dream. And the player bega
 You are the player.
 
 Wake up.`
+        //Paragraphs of lorem ipsum
         const lipsum_src = `Lorem ipsum dolor sit amet, consectetur adipiscing elit. Phasellus nec elit ac arcu tincidunt fringilla. Phasellus vel lectus nibh. Nullam id sapien dignissim odio bibendum faucibus ut non mauris. Maecenas dignissim leo in ipsum posuere, eget cursus elit consectetur. Cras odio nisi, porttitor at felis et, cursus tempor nunc. Donec finibus finibus varius. Donec iaculis, purus vitae bibendum molestie, massa dolor porttitor dui, sit amet volutpat dui massa et risus. Integer elementum pharetra euismod. Morbi vehicula interdum nulla imperdiet maximus. Aenean fermentum mauris ac dignissim pulvinar. Mauris dapibus nibh malesuada ultrices condimentum. Donec et tristique tellus. Phasellus consectetur aliquet est, ut egestas mauris rhoncus vitae. Fusce eu odio quis orci vestibulum hendrerit. Proin a sapien eu risus elementum venenatis. Suspendisse at augue eget neque gravida vehicula non lacinia turpis.
 
 Orci varius natoque penatibus et magnis dis parturient montes, nascetur ridiculus mus. Mauris erat lacus, pellentesque a risus nec, scelerisque efficitur mi. Nunc ullamcorper sed orci vitae pellentesque. Donec ullamcorper ipsum non arcu consectetur, quis bibendum nulla pretium. Nam finibus dui vel fringilla varius. Nunc sit amet viverra odio, et faucibus odio. Pellentesque habitant morbi tristique senectus et netus et malesuada fames ac turpis egestas.
@@ -236,6 +240,7 @@ Curabitur congue fermentum mi in convallis. Etiam sollicitudin magna massa, eu d
 Pellentesque eget quam nec leo condimentum tempus. Praesent auctor risus felis, at ornare nunc sagittis fringilla. Pellentesque placerat, justo porta auctor eleifend, justo nisi pharetra neque, at luctus metus leo sed elit. Nullam orci sapien, suscipit vitae magna id, porta rutrum ipsum. In mattis, magna sed molestie elementum, ligula lacus ultricies lorem, vitae lacinia enim erat eu nisl. Donec at quam ac leo ornare efficitur. Integer lectus diam, sollicitudin eget diam eu, varius pulvinar orci. Etiam feugiat nisl vel nunc interdum, a gravida ante euismod. Ut dictum ac sapien id viverra. Nunc feugiat massa nisl, a efficitur ante finibus quis.
 
 Nunc sit amet justo tempor nisi condimentum fringilla. Fusce eget imperdiet sem. Sed ut varius turpis. Vestibulum ut lacus vitae lorem tincidunt interdum eu non orci. Nam eu ex eget orci pulvinar consequat. Mauris pulvinar libero id felis interdum fermentum. Sed suscipit vitae metus id iaculis. Nam in maximus tellus. Quisque iaculis vitae purus vitae imperdiet. Donec nec dui augue. Nunc sagittis ipsum dolor, vulputate accumsan sapien aliquam sit amet. Ut nec risus dolor. Cras lobortis aliquet velit eget aliquam. Donec at arcu malesuada, interdum augue ut, porta sapien. Quisque finibus quis nunc fermentum interdum.`
+        //Sun Tzu's 'The Art of War'. Yes, the entire manuscript. Did I fucking stutter?
         const sun_src = `1.1
 The words of Sun the Master: —
 1.2
@@ -981,6 +986,7 @@ It is through the converted spy that we are able to use the five varieties, to t
 In ancient times the rise to power of the province of Yin was due to Ichih, who was sent to the country of Hsia. Likewise during the foundation of the state of Chu, Luya lived among the people of Shang.
 13.22
 Wherefore, intelligent rulers and wise generals use the cleverest men as spies, and invariably acquire great merit. The spy is a necessity to the army. Upon him the movement of the army depends.`
+        
         //Buttons to select which text to write
         const hamlet_btn = document.getElementById("hamlet")
         const guac_btn = document.getElementById("guac")
