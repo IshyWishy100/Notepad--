@@ -1,11 +1,16 @@
 <html>
     <style>
+        @import url('https://fonts.googleapis.com/css2?family=JetBrains+Mono:ital,wght@0,100..800;1,100..800&display=swap');
+        
         #notepad {
             white-space: pre-wrap;
         }
         
         html {
             text-align: center;
+            color: #00b00c;
+            font-family: "JetBrains Mono";
+            background-image: url("https://images.unsplash.com/photo-1520034475321-cbe63696469a?q=80&w=2070&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D")
         }
     </style>
 
@@ -16,6 +21,8 @@
         <button type="button" id="hamlet">Hamlet</button>
         <button type="button" id="guac">Guac</button>
         <button type="button" id="poem">Poem</button>
+        <button type="button" id="lipsum">Lipsum</button>
+        <button type="button" id="sun">Sun</button>
         
         <br>
         <span id="notepad"></span>
@@ -210,11 +217,776 @@ And the game was over and the player woke up from the dream. And the player bega
 You are the player.
 
 Wake up.`
-        
+        const lipsum_src = `Lorem ipsum dolor sit amet, consectetur adipiscing elit. Phasellus nec elit ac arcu tincidunt fringilla. Phasellus vel lectus nibh. Nullam id sapien dignissim odio bibendum faucibus ut non mauris. Maecenas dignissim leo in ipsum posuere, eget cursus elit consectetur. Cras odio nisi, porttitor at felis et, cursus tempor nunc. Donec finibus finibus varius. Donec iaculis, purus vitae bibendum molestie, massa dolor porttitor dui, sit amet volutpat dui massa et risus. Integer elementum pharetra euismod. Morbi vehicula interdum nulla imperdiet maximus. Aenean fermentum mauris ac dignissim pulvinar. Mauris dapibus nibh malesuada ultrices condimentum. Donec et tristique tellus. Phasellus consectetur aliquet est, ut egestas mauris rhoncus vitae. Fusce eu odio quis orci vestibulum hendrerit. Proin a sapien eu risus elementum venenatis. Suspendisse at augue eget neque gravida vehicula non lacinia turpis.
+
+Orci varius natoque penatibus et magnis dis parturient montes, nascetur ridiculus mus. Mauris erat lacus, pellentesque a risus nec, scelerisque efficitur mi. Nunc ullamcorper sed orci vitae pellentesque. Donec ullamcorper ipsum non arcu consectetur, quis bibendum nulla pretium. Nam finibus dui vel fringilla varius. Nunc sit amet viverra odio, et faucibus odio. Pellentesque habitant morbi tristique senectus et netus et malesuada fames ac turpis egestas.
+
+Proin laoreet massa tellus, vel semper purus facilisis ac. Etiam nec pretium nulla. Mauris volutpat ut odio facilisis ultrices. Suspendisse gravida condimentum odio et consectetur. Donec eleifend, urna id ultrices condimentum, sem eros posuere lacus, quis gravida magna nisi iaculis odio. Nulla fermentum tempor egestas. Mauris fermentum sem est, at tempor enim venenatis eu. Suspendisse aliquam lacinia sem sit amet facilisis. Donec semper bibendum nibh, ac pellentesque tortor ultrices sed. Donec egestas euismod semper.
+
+Donec vehicula, ipsum scelerisque rhoncus sodales, dui quam rutrum nisi, iaculis mattis felis magna et nibh. Maecenas quis justo pellentesque mauris ornare laoreet. Curabitur cursus ipsum sed vulputate varius. Maecenas suscipit aliquam libero euismod accumsan. Vivamus leo orci, blandit vel imperdiet et, fringilla sed purus. Aenean eget tincidunt libero, vitae faucibus nulla. Aenean sed pretium ligula. Vivamus quis laoreet nulla.
+
+Quisque augue nisi, fringilla cursus egestas nec, pretium quis nulla. Integer iaculis sed metus ut vulputate. Ut mattis sem vel sollicitudin maximus. Proin fermentum molestie augue non fringilla. Cras pulvinar turpis est, ac feugiat justo tempor sed. Nullam viverra sem a elementum porta. Cras sodales rutrum sagittis. Nam dignissim nec justo et euismod. Sed elementum erat at felis dapibus tincidunt.
+
+Sed eu magna magna. Curabitur euismod arcu est, eu dignissim quam faucibus eu. Praesent sed nisl ornare, pretium lorem aliquam, dictum justo. Nulla ut maximus dolor. Nullam laoreet placerat ultricies. Aliquam condimentum laoreet lorem, non gravida odio egestas sagittis. Quisque ac volutpat leo. Sed urna arcu, egestas vitae mollis dictum, vehicula eget ex.
+
+Maecenas tincidunt ipsum vel nibh tristique, et lobortis diam accumsan. Cras dignissim lacus at mi tincidunt, ut aliquam nisi congue. In non vulputate leo. Lorem ipsum dolor sit amet, consectetur adipiscing elit. Pellentesque mattis justo sed tincidunt rhoncus. Phasellus aliquet egestas arcu et aliquam. Vivamus suscipit sed metus eu porta. Suspendisse eros odio, aliquam sit amet ultricies ut, aliquam id nulla. Nullam in tellus et mi eleifend luctus in in lacus. Curabitur dapibus, lorem pretium feugiat sagittis, nisl nunc consectetur urna, ac commodo est nulla ac orci.
+
+Curabitur congue fermentum mi in convallis. Etiam sollicitudin magna massa, eu dignissim lectus malesuada efficitur. Curabitur cursus lectus tempus euismod varius. In hac habitasse platea dictumst. Curabitur vel urna purus. Curabitur at ullamcorper sem, sed pretium mauris. Pellentesque eget justo dapibus, ultrices diam eget, consectetur tellus. Morbi non mi id sapien commodo lacinia sed sed mauris. Duis vel turpis pulvinar, ultricies enim quis, ornare justo. Cras aliquet suscipit lacinia. Integer in leo id nisl ultrices placerat ac id enim. Integer eget aliquet nibh, vel vulputate lectus. Vestibulum ac tempus felis.
+
+Pellentesque eget quam nec leo condimentum tempus. Praesent auctor risus felis, at ornare nunc sagittis fringilla. Pellentesque placerat, justo porta auctor eleifend, justo nisi pharetra neque, at luctus metus leo sed elit. Nullam orci sapien, suscipit vitae magna id, porta rutrum ipsum. In mattis, magna sed molestie elementum, ligula lacus ultricies lorem, vitae lacinia enim erat eu nisl. Donec at quam ac leo ornare efficitur. Integer lectus diam, sollicitudin eget diam eu, varius pulvinar orci. Etiam feugiat nisl vel nunc interdum, a gravida ante euismod. Ut dictum ac sapien id viverra. Nunc feugiat massa nisl, a efficitur ante finibus quis.
+
+Nunc sit amet justo tempor nisi condimentum fringilla. Fusce eget imperdiet sem. Sed ut varius turpis. Vestibulum ut lacus vitae lorem tincidunt interdum eu non orci. Nam eu ex eget orci pulvinar consequat. Mauris pulvinar libero id felis interdum fermentum. Sed suscipit vitae metus id iaculis. Nam in maximus tellus. Quisque iaculis vitae purus vitae imperdiet. Donec nec dui augue. Nunc sagittis ipsum dolor, vulputate accumsan sapien aliquam sit amet. Ut nec risus dolor. Cras lobortis aliquet velit eget aliquam. Donec at arcu malesuada, interdum augue ut, porta sapien. Quisque finibus quis nunc fermentum interdum.`
+        const sun_src = `1.1
+The words of Sun the Master: —
+1.2
+To all nations War is a great matter. Upon the army death or life depend: it is the means of the existence or destruction of the State.
+1.3
+Therefore it must be diligently studied.
+1.4
+Now, in war, besides stratagem and the situation, there are five indispensable matters. The first is called The Way; the second, Heaven; the third, Earth; the fourth, the Leader; the fifth, Law.
+1.5
+The Way or the proper conduct of man. If the ruling authority be upright, the people are united: fearless of danger, their lives are at the service of their Lord.
+1.6
+Heaven. Yin and Yang; heat and cold; time and season.
+Earth. Distance; nature; extent; strategic position.
+The Leader. Intelligence; truth; benevolence; courage and strictness.
+Law. Partition and ordering of troops.
+1.7
+These things must be known by the leader: to know them is to conquer; to know them not is to be defeated.
+1.8
+Further, with regard to these and the following seven matters, the condition of the enemy must be compared with our own.
+1.9
+The seven matters are: —
+1.10
+The virtue of the prince; the ability of the general; natural advantages; the discipline of the armies; the strength of the soldiers; training of the soldiers; justice both in reward and punishment.
+1.11
+Knowing these things, I can foretell the victor.
+1.12
+If a general under me fight according to my plans, he always conquers, and I continue to employ him; if he differ from my plans, he will be defeated and dismissed from my service.
+1.13
+Wherefore, with regard to the foregoing, considering that with us lies the advantage, and the generals agreeing, we create a situation which promises victory; but as the moment and method cannot be fixed beforehand, the plan must be modified according to circumstances.
+1.14
+War is a thing of pretence: therefore, when capable of action, we pretend disability; when near to the enemy, we pretend to be far; when far away, we pretend to be near.
+1.15
+Allure the enemy by giving him a small advantage. Confuse and capture him. If there be defects, give an appearance of perfection, and awe the enemy. Pretend to be strong, and so cause the enemy to avoid you. Make him angry, and confuse his plans. Pretend to be inferior, and cause him to despise you. If he have superabundance of strength, tire him out; if united, make divisions in his camp. Attack weak points, and appear in unexpected places.
+1.16
+These are the secrets of the successful strategist, therefore they must not be made known beforehand.
+1.17
+At the reckoning in the Sanctuary before fighting, victory is to the side that excels in the foregoing matters. They that have many of these will conquer; they that have few will not conquer; hopeless, indeed, are they that have none.
+1.18
+If the condition of both sides with regard to these matters be known, I can foretell the victor.
+II. OPERATIONS OF WAR
+2.1
+Sun the Master said: —
+2.2
+Now the requirements of war are such that we need a thousand light chariots with four horses each; a thousand leather-covered chariots, and one hundred thousand armoured men; and we must send supplies to distant fields. Wherefore the cost at home and in the field, the entertainment of guests, glue and lacquer for repairs, and necessities for the upkeep of waggons and armour are such that in one day a thousand pieces of gold are spent. With that amount a force of one hundred thousand men can be raised: — you have the instruments of victory.
+2.3
+But, even if victorious, let the operations long continue, and the soldiers’ ardour decreases, the weapons become worn, and, if a siege be undertaken, strength disappears.
+2.4
+Again, if the war last long, the country’s means do not suffice. Then, when the soldiers are worn out, weapons blunted, strength gone and funds spent, neighbouring princes arise and attack that weakened country. At such a time the wisest man cannot mend the matter.
+2.5
+For, while quick accomplishment has been known to give the victory to the unskilful, the skilful general has never gained advantage from lengthy operations.
+2.6
+In fact, there never has been a country which has benefited from a prolonged war.
+2.7
+He who does not know the evils of war will not reap advantage thereby. He who is skilful in war does not make a second levy, does not load his supply waggons thrice.
+2.8
+War material and arms we obtain from home, but food sufficient for the army’s needs can be taken from the enemy.
+2.9
+The cost of supplying the army in distant fields is the chief drain on the resources of a state: if the war be distant, the citizens are impoverished.
+2.10
+In the neighbourhood of an army prices are high, and so the money of the soldiers and followers is used up. Likewise the state funds are exhausted, and frequent levies must be made; the strength of the army is dissipated, money is spent, the citizen’s home swept bare: in all, seven-tenths of his income is forfeited. Again, as regards State property, chariots are broken, horses worn out, armour and helmet, arrow and bow, spear, shield, pike and fighting tower, waggon and oxen used and gone, so that six-tenths of the Government’s income is spent.
+2.11
+Therefore the intelligent general strives to feed on the enemy; one bale of the enemy’s rice counts as twenty from our own waggons; one bundle of the enemy’s forage is better than twenty of our own.
+2.12
+Incitement must be given to vanquish the enemy.
+2.13
+They who take advantage of the enemy should be rewarded.
+2.14
+They who are the first to lay their hands on more than ten of the enemy’s chariots should be rewarded; the enemy’s standard on the chariots exchanged for our own; the captured chariots mixed with our own chariots and taken into use.
+2.15
+The accompanying warriors must be treated well, so that, while the enemy is beaten, our side increases in strength.
+2.16
+Now the object of war is victory; not lengthy operations, even skilfully conducted.
+2.17
+The good general is the lord of the people’s lives, the guardian of the country’s welfare.
+III. THE ATTACK BY STRATAGEM
+3.1
+Sun the Master said: —
+3.2
+Now by the laws of war, better than defeating a country by fire and the sword, is to take it without strife.
+3.3
+Better to capture the enemy’s army intact than to overcome it after fierce resistance.
+3.4
+Better to capture the “Lu,” the “Tsu” or the “Wu” whole, than to destroy them in battle.
+3.5
+To fight and conquer one hundred times is not the perfection of attainment, for the supreme art is to subdue the enemy without fighting.
+3.6
+Wherefore the most skilful warrior outwits the enemy by superior stratagem; the next in merit prevents the enemy from uniting his forces; next to him is he who engages the enemy’s army; while to besiege his citadel is the worst expedient.
+3.7
+A siege should not be undertaken if it can possibly be avoided. For, before a siege can be commenced, three months are required for the construction of stages, battering-rams and siege engines; then a further three months are required in front of the citadel, in order to make the “Chuyin.” Wherefore the general is angered, his patience exhausted, his men surge like ants against the ramparts before the time is ripe, and one-third of them are killed to no purpose. Such are the misfortunes that sieges entail.
+3.8
+Therefore the master of war causes the enemy’s forces to yield, but without fighting; he captures his fortress, but without besieging it; and without lengthy fighting takes the enemy’s kingdom. Without tarnishing his weapons he gains the complete advantage.
+3.9
+This is the assault by stratagem.
+3.10
+By the rules of war, if ten times as strong as the enemy, surround him; with five times his strength, attack; with double his numbers, divide. If equal in strength, exert to the utmost, and fight; if inferior in numbers, manœuvre and await the opportunity; if altogether inferior, offer no chance of battle. A determined stand by inferior numbers does but lead to their capture.
+3.11
+The warrior is the country’s support. If his aid be entire, the country is of necessity strong; if it be at all deficient, then is the country weak.
+3.12
+Now a prince may embarrass his army in three ways, namely: —
+3.13
+Ignorant that the army in the field should not advance, to order it to go forward; or, ignorant that the army should not retreat, order it to retire.
+3.14
+This is to tie the army as with a string.
+Ignorant of military affairs, to rule the armies in the same way as the state.
+This is to perplex the soldiers.
+Ignorant of the situation of the army, to settle its dispositions.
+3.15
+This is to fill the soldiers with distrust.
+3.16
+If the army be perplexed and distrustful, then dangers from neighbouring princes arise. The army is confounded, and offered up to the enemy.
+3.17
+There are five occasions when victory can be foretold: —
+3.18
+When the general knows the time to fight and when not to fight; or understands when to employ large or small numbers; when government and people are of one mind; when the state is prepared, and chooses the enemy’s unguarded moment for attack; when the general possesses ability, and is not interfered with by his prince.
+3.19
+These five things are the heralds of victory.
+3.20
+It has been said aforetime that he who knows both sides has nothing to fear in a hundred fights; he who is ignorant of the enemy, and fixes his eyes only on his own side, conquers, and the next time is defeated; he who not only is ignorant of the enemy, but also of his own resources, is invariably defeated.
+IV. THE ORDER OF BATTLE
+4.1
+Sun the Master said: —
+4.2
+The ancient masters of war first made their armies invincible, then waited until the adversary could with certainty be defeated.
+4.3
+The causes of defeat come from within; victory is born in the enemy’s camp.
+4.4
+Skilful soldiers make defeat impossible, and further render the enemy incapable of victory.
+4.5
+But, as it is written, the conditions necessary for victory may be present, but they cannot always be obtained.
+4.6
+If victory be unattainable, we stand on the defensive; if victory be sure, we attack.
+4.7
+Deficiency compels defence; super-abundance permits attack.
+4.8
+The skilful in defence crouch, hidden in the deepest shades; the skilful in attack push to the topmost heaven.
+4.9
+If these precepts be observed, victory is certain.
+4.10
+A victory, even if popularly proclaimed as such by the common folk, may not be a true success. To win in fight, and for the kingdom to say, “Well done,” does not mark the summit of attainment. To lift an autumn fleece is no proof of strength; the eyes that only see the sun and moon are not the eagle’s; to hear the thunder is no great thing.
+4.11
+As has been said aforetime, the able warrior gains the victory without desperate and bloody engagements, and wins thereby no reputation for wisdom or brave deeds. To fight is to win, for he attacks only when the enemy has sown the seeds of defeat.
+4.12
+Moreover, the skilful soldier in a secure position does not let pass the moment when the enemy should be attacked.
+4.13
+The army that conquers makes certain of victory, and then seeks battle.
+4.14
+The army destined to defeat, fights, trusting that chance may bring success to its arms.
+4.15
+The skilful leader is steadfast in the “Way”; upholds the Law, and thereby controls the issue.
+4.16
+Touching the laws of war, it is said: first, the rule; second, the measure; third, the tables; fourth, the scales; fifth, the foretelling of victory.
+4.17
+For the rule is the survey of land; the measure tells the amount of that land’s produce; the tables its population; from the scales their weight or quality is made known; and then can we calculate victory or defeat.
+4.18
+The army that conquers as against the army destined to defeat, is as a beam against a feather in the scales. The attack of conquering forces is as the outburst of long-pent-up waters into sunken valleys.
+4.19
+Such are the orders of battle.
+V. THE SPIRIT OF THE TROOPS
+5.1
+Sun the Master said: —
+5.2
+The control of large numbers is possible, and like unto that of small numbers, if we subdivide them.
+5.3
+By means of drum, bell and flag, the direction of large forces in battle is possible, and like unto the direction of small forces.
+5.4
+By the skilful interchange of normal and abnormal manœuvres are the armies certainly preserved from defeat.
+5.5
+The enemy is crushed, like the fall of a grindstone upon an egg, by knowledge of his strength and weakness, and by the employment of truth and artifice.
+5.6
+Moreover, in battle the enemy is engaged with the normal and defeated by the abnormal force.
+5.7
+The abnormal force, skilfully handled, is like the heaven and earth, eternal; as the tides and the flow of rivers, unceasing; like the sun and moon, for ever interchanging; coming and passing, as the seasons.
+5.8
+There are five notes; but by combinations, innumerable harmonies are produced. There are but five colours; but if we mix them, the shades are infinite. There are five tastes, but if we mix them there are more flavours than the palate can distinguish.
+5.9
+In war there are but two forces, the normal and the abnormal; but they are capable of infinite variation. Their mutual interchange is like a wheel, having neither beginning or end. They are a mystery that none can penetrate.
+5.10
+As the rush of rock-shouldering torrents, so is the spirit of the troops.
+5.11
+Like the well-judged flight of the falcon, in a flash crushing its quarry, so should the stroke be timed.
+5.12
+Wherefore the spirit of the good fighter is terrifying, his occasions sudden; like the stretched cross-bow, whose string is released at the touch of the trigger.
+5.13
+In the maze and tumult of the battle, there is no confusion; in the thick of action the battle array is impenetrable.
+5.14
+If discipline be perfect, disorder can be simulated; if truly bold, we can feign fear; if really strong, we can feign weakness.
+5.15
+We simulate disorder by subdivision; fear, by spirit; weakness, by battle formation.
+5.16
+We set the enemy in motion by adopting different formations to which he must conform.
+5.17
+If we offer the enemy a point of advantage, he will certainly take it: we give him an advantage, set him in motion and then fall upon him.
+5.18
+Wherefore the good fighter seeks victory from spirit, and does not depend entirely upon the skill of his men. He is careful in his choice, and leaves the rest to battle force; yet, when an opening or advantage shows, he pushes it to its limits.
+5.19
+As a log or rock which, motionless on flat ground, yet moves with ever-increasing force when set on an incline, so await the opportunity, and so act when the opportunity arrives.
+5.20
+If the general be skilful, the spirit of his troops is as the impetus of a round stone rolled from the top of a high mountain.
+VI. EMPTINESS AND STRENGTH
+6.1
+Sun the Master said: —
+6.2
+To be the first in the field, and there to await the enemy, is to husband strength.
+6.3
+To be late, and hurrying to advance to meet the foe, is exhausting.
+6.4
+The good fighter contrives to make the enemy approach; he does not allow himself to be beguiled by the enemy.
+6.5
+By offering an apparent advantage, he induces the enemy to take up a position that will cause his defeat; he plants obstructions to dissuade him from acting in such a way as to threaten his own dispositions.
+6.6
+If the enemy be at rest in comfortable quarters, harass him; if he be living in plenty, cut off his supplies; if sitting composedly awaiting attack, cause him to move.
+6.7
+This may be done by appearing where the enemy is not, and assaulting unexpected points.
+6.8
+If we go where the enemy is not, we may go a thousand leagues without exhaustion.
+6.9
+If we attack those positions which the enemy has not defended, we invariably take them: but on the defence we must be strong, even where we are not likely to be attacked.
+6.10
+Against those skilful in attack, the enemy does not know where to defend: against those skilful in defence, the enemy does not know where to attack.
+6.11
+Now the secrets of the art of offence are not to be easily apprehended, as a certain shape or noise can be understood, of the senses; but when these secrets are once learnt, the enemy is mastered.
+6.12
+We attack, and the enemy cannot resist, because we attack his insufficiency; we retire, and the enemy cannot pursue, because we retire too quickly.
+6.13
+Again, when we are anxious to fight, but the enemy is serenely secure behind high walls and deep moats; we attack some such other place that he must certainly come out to relieve.
+6.14
+When we do not want to fight, we occupy an unfortified line; and prevent the enemy from attacking by keeping him in suspense.
+6.15
+By making feints, and causing the enemy to be uncertain as to our movements, we unite, whilst he must divide.
+6.16
+We become one body; the enemy being separated into ten parts. We attack the divided ten with the united one. We are many, the enemy is few, and in superiority of numbers there is economy of strength.
+6.17
+The place selected for attack must be kept secret. If the enemy know not where he will be attacked, he must prepare in every quarter, and so be everywhere weak.
+6.18
+If the enemy strengthen his front, he must weaken his rear; if he strengthen his right, his left is weakened; and if he strengthen his left, his right is weakened.
+6.19
+Everywhere to make preparations, is to be everywhere weak. The enemy is weakened by his extended preparations, and we gain in strength.
+6.20
+Having decided on the place and day of attack, though the enemy be a hundred leagues away, we can defeat him.
+6.21
+If the ground and occasion be not known, the front cannot help the rear; the left cannot support the right, nor the right the left, nor the rear the front. For on occasion, the parts of the army are two score leagues apart, while a distance of four or five leagues is comparatively close.
+6.22
+The soldiers of Wu are less than the soldiers of Yueh; but as superiority in numbers does not of necessity bring victory, I say, then, that we may obtain the victory.
+6.23
+If the enemy be many in number, prevent him from taking advantage of his superiority, and ascertain his plan of operations. Provoke the enemy and discover the state of his troops; feint and discover the strength of his position. Flap the wings, and unmask his sufficiency or insufficiency. By constant feints and excursions, we may produce on the enemy an impression of intangibility, which neither spies nor art can dispel.
+6.24
+The general makes his plans in accordance with the dispositions of the enemy, and puts his hosts in motion; but the multitude cannot appreciate the general’s intention; they see the signs of victory, but they cannot discover the means.
+6.25
+If a victory be gained by a certain stratagem, do not repeat it. Vary the stratagem according to circumstances.
+6.26
+An army may be likened to water.
+6.27
+Water leaves dry the high places, and seeks the hollows. An army turns from strength and attacks emptiness.
+6.28
+The flow of water is regulated by the shape of the ground; victory is gained by acting in accordance with the state of the enemy.
+6.29
+The shape of water is indeterminate; likewise the spirit of war is not fixed.
+6.30
+The leader who changes his tactics in accordance with his adversary, and thereby controls the issue, may be called the God of war.
+6.31
+Among the five elements there is no settled precedence; the four seasons come and go; the days are long and short; and the moon waxes and wanes. So in war there is no fixity.
+VII. BATTLE TACTICS
+7.1
+Sun the Master said: —
+7.2
+For the most part, military procedure is as follows: —
+7.3
+The general receives orders from his lord; assembles and settles harmony among the forces, and takes the field.
+7.4
+There is nothing more difficult than Battle Tactics. Their difficulty lies in the calculation of time and distance, and the reversal of misfortune.
+7.5
+To make the enemy take a circuitous route by a show of gain, and then, whilst starting after him, to arrive before him, is to be a master of the art of manœuvre.
+7.6
+The operations of an army may reap advantage; the wrangles of a multitude are fraught with peril.
+7.7
+Employing our whole force at one time in order to gain advantage over the enemy, we may not have time enough to gain our object. If we push on with a portion of the force only, the transport is lost. Discarding helmet and armour; stopping neither day nor night; marching double distance; doing double work; and finally contending with the enemy at a distance of a hundred leagues: results in the loss of the general. Since the strong men arrive first, and the tired drop in rear, only one-tenth of the forces is available.
+7.8
+A forced march of fifty leagues to secure an advantage may result in failure to the leader of the vanguard, for only half his men will arrive.
+7.9
+After a forced march of thirty leagues to secure an advantage, only two-thirds of the army will be available.
+7.10
+Further, a lack of ammunition, of supplies, or of stores, may lead to disaster.
+7.11
+The ruler who is ignorant of the designs of neighbouring princes, cannot treat with them.
+7.12
+He who is ignorant of mountain and forest, defile and marsh, cannot lead an army.
+7.13
+He who does not employ a guide, cannot gain advantage from the ground.
+7.14
+Disguise your movements; await a favourable opportunity; divide or unite according to circumstance.
+7.15
+Let your attack be swift as the wind; your march calm like the forest; your occupation devastating as fire. In defence, as a mountain rest firm; like darkness impenetrable to the enemy. Let your movements be swift as the lightning.
+7.16
+Let as many as possible take part in the plunder: distribute the profit from the captured territory.
+7.17
+So he who understands the crooked and the straight way conquers.
+7.18
+These are the methods of Battle Tactics.
+7.19
+According to the ancient books on war, the drum and bell are used, because the voice does not carry; the flag is used to assist the sight. The use of bell, drum, banner and flag is to attract the united attention of eye and ear.
+7.20
+When all are united, the strong are not left to go forward alone, the cowardly are not free to retreat unrestricted. In this way can a multitude be used.
+7.21
+Therefore in night fighting, beacons and drums are largely used; in day fighting, a great number of banners and flags and the enemy’s eyes and ears are confounded.
+7.22
+We thus awe his army, and defeat his general’s ambition.
+7.23
+In the morning the spirits are keen; at midday there is a laziness; in the evening a desire to return. Wherefore, he who uses his soldiers well, avoids the time when the spirits are keen; but attacks the enemy when he is languid or seeking his camp.
+7.24
+Thus should the nature of energy be turned to account.
+7.25
+To oppose confusion with order, clamour with quiet, is to have the heart under control.
+7.26
+To await an enemy from a distance, to oppose hunger with satiety, rest with fatigue, is the way to husband strength.
+7.27
+Do not attack where lines of banners wave, nor the serried ranks of battle spread, but patiently await your time.
+7.28
+Do not attack an enemy on high ground, nor one who has high ground at his back. Do not pursue an enemy who is imitating flight; do not attack a spirited enemy.
+7.29
+If the enemy offer an allurement, do not take it.
+7.30
+Do not interfere with an enemy who has struck camp, and is about to retire. When surrounding an enemy, allow him an outlet. Do not press a desperate enemy.
+7.31
+These are the methods of employing troops.
+VIII. THE NINE CHANGES
+8.1
+Sun the Master said: —
+8.2
+In general, the procedure of war is: — the Leader, having received orders from his lord, assembles the armies.
+8.3
+Do not camp on marshy or low-lying ground; enter into friendly relations with neighbouring states; do not linger in a far country; use stratagem in mountainous and wooded country; on death ground, fight.
+8.4
+There are always roads that must be avoided; forces that must not be attacked; castles that must not be besieged; ground that must not be chosen for encounter; orders from the lord that must not be obeyed.
+8.5
+The general who knows the Nine Changes understands the use of troops; on the contrary, he who does not understand them, can make no use of his topographical knowledge.
+8.6
+In the management of armies, if the art of the Nine Changes be understood, a knowledge of the Five Advantages is of no avail.
+8.7
+The wise man considers well both advantage and disadvantage. He sees a way out of adversity, and on the day of victory to danger is not blind.
+8.8
+In reducing an enemy to submission, inflict all possible damage upon him; make him undertake useless adventures; also make neighbouring rulers move as you would desire them by tempting them with gain.
+8.9
+Wherefore in the conduct of war do not depend on the enemy’s not coming, but rely on your own preparations; do not count on the enemy not attacking your fortress, but leave nothing undefended.
+8.10
+Generals must be on their guard against these five dangerous faults: —
+Blind impetuosity, which leads to death.
+Over-cautiousness, which leads to capture.
+Quick temper, which brings insult.
+8.11
+A too rigid propriety, which invites disgrace.
+Over-regard for the troops, which causes inconvenience.
+8.12
+These five faults in the leader are disastrous in war. The overthrow of the army and the slaughter of the general arise from them. Therefore they must be carefully considered.
+IX. MOVEMENT OF TROOPS
+9.1
+Sun the Master said: —
+9.2
+Touching the disposal of troops and observation of the enemy in relation to mountain warfare: —
+9.3
+Cross mountains and camp in valleys, selecting positions of safety.
+Place the army on high ground, and avoid an enemy in high places.
+In relation to water: —
+9.4
+After crossing waters, pass on immediately to a distance. When the enemy is crossing a stream, do not meet and engage him in the waters, but strike when half his force has passed over. Do not advance on an enemy near water, but place the army on high ground, and in safety.
+9.5
+Do not fight when the enemy is between the army and the source of the river.
+With regard to marshes: —
+Cross salty marshes quickly; do not linger near them.
+9.6
+If by chance compelled to fight in the neighbourhood of a marsh, seek a place where there is water and grass, and trees in plenty in the rear.
+9.7
+In open country place the army in a convenient place with rising ground in the right rear; so that while in front lies death, behind there is safety.
+9.8
+Such is war in flat country.
+9.9
+Huangti, by observing these things, gained the victory over four Princes.
+9.10
+As a rule, the soldiers prefer high ground to low. They prefer sunny places to those the sun does not reach.
+9.11
+If the health of the troops be considered, and they are encamped on high and sunny ground, diseases will be avoided, and victory made certain.
+9.12
+If there be rising ground, encamp on its sunny side and in front of it; for thereby the soldiers are benefited, and the ground used to our advantage.
+9.13
+If, owing to rains in the upper reaches, the river become turbulent, do not cross until the waters have quieted.
+9.14
+Steep and impassable valleys; well-like places; confined places; tangled impenetrable ground; swamps and bogs; narrow passages with pitfalls: — quickly pass from these, and approach them not. Cause the enemy to approach near to them, but keep yourself from these places; face them, so that the enemy has them in his rear.
+9.15
+If there be near to the army, precipices, ponds, meres, reeds and rushes, or thick forests and trees, search them thoroughly. These are places where the enemy is likely to be in ambush.
+9.16
+When the enemy is close, but quiet, he is strong in reliance on natural defences.
+9.17
+If the enemy challenge to fight from afar, he wishes you to advance.
+9.18
+If the enemy be encamped in open country, it is with some special object in view.
+9.19
+Movement among the trees shows that the enemy is advancing. Broken branches and trodden grass, as of the passing of a large host, must be regarded with suspicion.
+9.20
+The rising of birds shows an ambush.
+9.21
+Startled beasts show that the enemy is stealthily approaching from several sides.
+9.22
+High, straight spurts of dust betoken that chariots are coming.
+9.23
+Long, low masses of dust show the coming of infantry.
+9.24
+Here and there, thin and high columns of dust are signs that firewood and fodder are being collected.
+9.25
+Small clouds of dust moving to and fro are signs that the enemy is preparing to encamp for a short time.
+9.26
+Busy preparations and smooth words show that the enemy is about to advance to attack.
+9.27
+Big words, and the spurring forward of horsemen, are signs that the enemy is about to retire.
+9.28
+An advance of the light chariots to the flanks of the camp is a sign that the enemy is coming forth to fight.
+9.29
+Without consultation, suddenly to desire an armistice, is a mark of ulterior design.
+9.30
+The passing to and fro of messengers, and the forming up of troops, show that the enemy has some movement on foot.
+9.31
+An advance, followed by sudden retirement, is a lure to attack.
+9.32
+When the enemy use their weapons to rest upon, they are hungry.
+9.33
+If the drawers of water drink at the river, the enemy is suffering from thirst.
+9.34
+Disregard of booty that lies ready at hand is a sign of exhaustion.
+The clustering of birds round a position shows that it is unoccupied.
+Voices calling in the night betoken alarm.
+Disorder in the army is a sign that the general is disregarded.
+9.35
+A changing about of flags and banners is a sign that the army is unsettled.
+9.36
+If the officers be angry, it is because the soldiers are tired, and slow to obey.
+9.37
+The killing of horses for food shows that the enemy is short of provisions.
+9.38
+When the cooking-pots are hung up on the wall and the soldiers turn not in again, the enemy is at an end of his resources.
+9.39
+Exceeding graciousness and familiarity on the part of the general show that he has lost the confidence of the soldiers.
+9.40
+Frequent rewards show that discipline is at an end.
+Frequent punishments are a sign that the general is in difficulties.
+The general who first blusters, and then is obsequious, is without perception.
+He who offers apologies and hostages is anxious for a truce.
+9.41
+When both sides, eager for a fight, face each other for a considerable time, neither advancing nor retiring, the occasion requires the utmost vigilance and circumspection.
+9.42
+Numbers are no certain mark of strength.
+9.43
+Even if incapable of a headlong assault, if the forces be united, and the enemy’s condition ascertained, victory is possible.
+9.44
+He who without taking thought makes light of the enemy is certain to be captured.
+9.45
+If a general who is strange to the troops punish them, they cease to obey him. If they are not obedient, they cannot be usefully employed.
+9.46
+If the troops know the general, but are not affected by his punishments, they are useless.
+9.47
+By humane treatment we obtain obedience; authority brings uniformity. Thus we obtain victory.
+9.48
+If the people have been trained in obedience from the beginning, they respect their leader’s commands.
+9.49
+If the people be not early trained to obedience, they do not respect their leader’s commands.
+9.50
+Orders are always obeyed, if general and soldiers are in sympathy.
+X. GROUND
+10.1
+Sun the Master said: —
+10.2
+With regard to the different natures of ground there are: —
+10.3
+Open ground; broken ground; suspended ground; defiles; precipices; far countries.
+10.4
+Open ground is that where either side has liberty of movement: be quick to occupy any high ground in the neighbourhood and consider well the line of supplies.
+10.5
+Broken ground. Advance is easy, but retreat from it is difficult. Here, if the enemy be not prepared, we may win: but should he be prepared, and defeat us, and retreat be impossible, then there is disaster.
+10.6
+Suspended ground. The side that takes the initiative is under a disadvantage. Here, if the enemy offer some allurement, we should not advance: but rather, by feigning retreat, wait until he has put forth half his force. Then we may attack him with advantage.
+10.7
+Defiles, make haste to occupy; garrison strongly and await the enemy. Should the enemy be before you, and in strength, do not engage him; but if there be unoccupied points, attack him.
+10.8
+In precipitous ground quickly occupy a position on a sunny height, and await the enemy. If the enemy be before you, withdraw and do not attack him.
+10.9
+If distant from the enemy, and the forces be equal, to take the initiative is disadvantageous.
+10.10
+Now, these are the six kinds of ground. It is the duty of generals to study them.
+10.11
+Again, there are six calamities among the troops, arising, not from defect of ground, or lack of opportunity, but from the general’s incapacity.
+10.12
+These are: repulse, relaxation, distress, disorganisation, confusion and rout.
+10.13
+If troops be sent to attack an enemy of equal quality, but ten times their number, they retire discomfited.
+10.14
+Strong soldiers with weak officers cause relaxation.
+10.15
+Able officers with feeble soldiers cause distress.
+10.16
+Enraged senior officers, who fall upon the enemy without orders, and obey not the general because he does not recognise their abilities, produce disorganisation.
+10.17
+Weak and amiable generals, whose directions and leadership are vague, whose officers’ and men’s duties are not fixed, and whose dispositions are contradictory, produce confusion.
+10.18
+Generals, who are unable to estimate the enemy, who oppose small numbers to large, weakness to strength, and who do not put picked men in the van of the army, cause it to be routed.
+10.19
+These six things lead to defeat. It is the duty of the general to study them carefully.
+10.20
+Ground is the handmaid of victory.
+10.21
+Ability to estimate the enemy, and plan the victory; an eye for steepness, command and distances: these are the qualities of the good general.
+10.22
+Whosoever knows these things, conquers; he who understands them not, is defeated.
+10.23
+If victory be certain from the military standpoint, fight, even if the lord forbid.
+10.24
+If defeat be certain from the military standpoint, do not fight, even though the lord commands it.
+10.25
+The general who advances, from no thought of his own glory, or retires, regardless of punishment; but only strives for the people’s welfare, and his lord’s advantage, is a treasure to the state.
+10.26
+The good general cares for his soldiers, and lovingly treats them as his children; as a consequence they follow him through deep valleys, and are beside him in death.
+10.27
+Nevertheless, over-care for the soldiers may cause disobedience; over-attention may make them unserviceable; over-indulgence may produce disorder: they become like spoilt children, and cannot be used.
+10.28
+He who is confident of his own men, but is ignorant that the enemy should not be attacked, has no certainty of victory.
+10.29
+He who knows that the enemy may be attacked with advantage, but knows not his own men, has no certainty of victory.
+10.30
+Confidence in the troops, right judgment when to attack the enemy, but ignorance of the ground, bring uncertain victory.
+10.31
+The wise soldier, once in motion, does not waver, and is never at a loss.
+10.32
+As has been said: “Know thyself; know the enemy; fear not for victory.”
+10.33
+Also, if the season and the opportunity be realised, and the ground known, complete victory is certain.
+XI. THE NINE GROUNDS
+11.1
+Sun the Master said: —
+11.2
+In respect to the conduct of war there are: —
+11.3
+Distracting ground; disturbing ground; ground of contention; intersecting ground; path-ridden ground; deeply-involved ground; difficult ground; enclosed ground; death ground.
+11.4
+At all times, when the prince fights in his own territory, it is called distracting ground.
+11.5
+That ground a short way inside the enemy’s border is called disturbing ground.
+11.6
+Ground giving advantage to whichever side is in possession, is called ground of contention.
+11.7
+Ground to which either side has access, is called intersecting ground.
+11.8
+Ground between three provinces first possession of which enables the peoples of the earth to be controlled, is called path-ridden ground.
+11.9
+The interior of the enemy’s country with many of his fortified towns in rear, is called deeply-involved ground.
+11.10
+Mountain and forest, precipices, ravines, marsh and swamp, all places where passage is hard, are called difficult ground.
+11.11
+A narrow entrance and winding outlet, where a small number can oppose a large force, is called enclosed ground.
+11.12
+That ground where delay means disaster, is called death ground.
+11.13
+Wherefore, do not fight on distracting ground; do not linger on disturbing ground.
+11.14
+If the enemy be in possession of disputed ground, do not attack.
+In intersecting ground, do not interrupt the highways.
+At the crossing of highways, cultivate intercourse.
+When deeply involved, levy and store up the enemy’s property.
+11.15
+Quickly depart from difficult ground.
+On enclosed ground, use stratagem.
+On death ground, fight.
+11.16
+The skilful fighters of old were at pains to disconnect the enemy’s front and rear; they cut asunder small and large forces of the enemy; prevented mutual help between his officers and men; spread mistrust between high and low. They scattered the enemy, and prevented him from concentrating; if his soldiers were assembled, they were without unity.
+11.17
+If there be a chance of victory, move; if there be no chance of success, stand fast.
+11.18
+If I were asked how a powerful and united force of the enemy should be met, I would say: lay hands on what the enemy cherishes and he will conform to our desires.
+11.19
+In war, above all, speed sustains the spirit of the troops. Strike before the enemy is ready; and attack his unpreparedness from an unexpected quarter.
+11.20
+With regard to war in foreign lands. When strangers in a far country the soldiers are united and are proof against defeat. Plunder fertile plains so that the army is fed; be careful of the health of the soldiers; do not tire them uselessly; unite their minds; store up strength; plan well and secretly. If there be no refuge the soldiers will not fly from death.
+11.21
+If there be no alternative but death, the soldiers exert themselves to the utmost.
+11.22
+In desperate places, soldiers lose the sense of fear.
+If there be no place of refuge, there will be no wavering.
+If deeply involved in the enemy’s country, there is unity.
+11.23
+If it be unavoidable, the soldiers will fight their hardest. Even without warnings they are vigilant; they comply without insistence; without stipulations they are tractable; without explicit instructions they will trust the general and obey him.
+11.24
+Prohibit the discussion of signs and omens, and remove the soldiers’ doubts; then to the moment of death they will be undistracted.
+11.25
+Riches are denied the soldiers, not because money is a bad thing; old age is forbidden them, but not because long life is evil. Hardships and danger are the proper lot of the soldier.
+11.26
+When the order for attack is given, the collars of those who are sitting may be wet with tears; tears may roll down the cheeks of those reclining; yet these men, in a desperate place, will fight with the courage of Chu and Kuei.
+11.27
+Soldiers should be used like the snakes on Mt. Chang; which, if you hit on the head, the tail will strike you; if you hit the tail, the head will strike you; if you strike its middle, head and tail will strike you together.
+11.28
+Should any one ask me whether men can be made to move like these snakes, I say, yes. The men of Wu and Yueh hate each other; yet, if they cross a river in the same boat and a storm overtake them, they help each other like the two hands.
+11.29
+The horses may be tied, and the chariot wheels sunk in the mud; but that does not prevent flight.
+11.30
+Universal courage and unity depend on good management.
+11.31
+The best results from both the weak and strong are obtained by a proper use of the ground.
+11.32
+The skilful warrior can lead his army, as a man leads another by the hand, because he places it in a desperate position.
+11.33
+The general should be calm, inscrutable, just and prudent. He should keep his officers and men in ignorance of his plans, and inform no one of any changes or fresh departures. By changing his camps, and taking devious and unexpected routes, his plans cannot be guessed.
+11.34
+As one taking away the ladder from under those mounted upon the roof, so acts the general when his men are assembled to fight. He penetrates into the heart of the enemy’s country and then divulges his plans. He drives the army hither and thither like a flock of sheep, knowing not whither they go.
+11.35
+Therefore the general should assemble the armies, and place them in a desperate position.
+11.36
+The different natures of the Nine Grounds; the suiting of the means to the occasion; the hearts of men: these are things that must be studied.
+11.37
+When deep in the interior of a hostile country, there is cohesion; if only on the borders, there is distraction. To leave home and cross the borders is to be free from interference.
+11.38
+On distracting ground, unite the soldiers’ minds.
+On disturbing ground, keep together.
+On disputed ground, try to take the enemy in rear.
+On intersecting ground, look well to the defences.
+11.39
+On path-ridden ground, cultivate intercourse.
+On deeply-involved ground be careful of supplies.
+On difficult ground, do not linger.
+On enclosed ground, close the path of escape.
+11.40
+On death ground, show the soldiers that there is no chance of survival.
+11.41
+It is the nature of soldiers to defend when surrounded, to fight with energy when compelled thereto, to pursue the enemy if he retreat.
+11.42
+He cannot treat with other rulers who knows not their ambitions.
+11.43
+He who knows not mountain and forest; cliffs; ravines; lakes and marshes; cannot conduct an army.
+11.44
+He who does not use guides, cannot take advantage of the ground.
+11.45
+He who has not a complete knowledge of the Nine Grounds, cannot gain military dominion.
+11.46
+The great general, when attacking a powerful nation, prevents the enemy from concentrating his hosts.
+11.47
+He overawes the enemy so that other states cannot join against him.
+11.48
+He does not struggle for the favour of other states; nor is he careful of their rights. He has confidence in himself, and awes the enemy.
+11.49
+Therefore he easily takes the fortress, or reduces the country to subjection.
+In the bestowal of rewards, or in his orders, he is not bound by ancient rule.
+He manages his forces as though they were one man.
+11.50
+Orders should direct the soldiers; but while what is advantageous should be made known, what is disadvantageous should be concealed.
+11.51
+If the forces be plunged into danger, there is survival; from death ground there is retrieval; for the force in danger gains the victory.
+11.52
+Discover the enemy’s intentions by conforming to his movements. When these are discovered, then, with one stroke, the general may be killed, even though he be one hundred leagues distant.
+11.53
+When war is declared, close the barriers; destroy passports; prevent the passage of the enemy’s spies; conduct the business of the government with vigilance.
+11.54
+Take immediate advantage of the enemy’s weakness; discover what he most values, and plan to seize it.
+11.55
+Shape your plans according to rule, and the circumstances of the enemy.
+11.56
+At first behave with the discretion of a maiden; then, when the enemy gives an opening, dart in like a rabbit.
+11.57
+The enemy cannot defend himself.
+XII. ASSAULT BY FIRE
+12.1
+Sun the Master said: —
+12.2
+There are five ways of attack by fire:
+12.3
+The first is called barrack burning; the second, commissariat burning; the third, equipment burning; the fourth, store burning; the fifth, the company burning.
+12.4
+The moment for the fire assault must be suitable. Further, appliances must always be kept at hand.
+12.5
+There is a time and day proper for the setting and carrying out of the fire assault; namely: such time as the weather is dry; and a day when the moon is in the quarters of the stars Chi, Pi, I, Chen: for these are days of wind.
+12.6
+Regard well the developments that will certainly arise from the fire, and act upon them. When fire breaks out inside the enemy’s camp, thrust upon him with all speed from without; but if his soldiers be quiet, wait, and do not attack.
+12.7
+When the fire is at its height, attack or not, as opportunity may arise.
+12.8
+If the opportunity be favourable, set fire to the enemy’s camp, and do not wait for it to break out from within.
+12.9
+When fire breaks out on the windward side, do not attack from the leeward.
+12.10
+Wind that rises in the day lasts long. Wind that rises in the night time quickly passes away.
+12.11
+The peculiarities of the five burnings must be known, and the calendar studied, and, if the attack is to be assisted, the fire must be unquenchable.
+12.12
+If water is to assist the attack, the flood must be overwhelming.
+12.13
+Water may isolate or divide the enemy; fire may consume his camp; but unless victory or possession be obtained, the enemy quickly recovers, and misfortunes arise. The war drags on, and money is spent.
+12.14
+Let the enlightened lord consider well; and the good general keep the main object in view. If no advantage is to be gained thereby, do not move; without prospect of victory, do not use the soldiers; do not fight unless the state be in danger.
+12.15
+War should not be undertaken because the lord is in a moment of passion. The general must not fight because there is anger in his heart.
+12.16
+Do not make war unless victory may be gained thereby; if there be prospect of victory, move; if there be no prospect, do not move.
+12.17
+For passion may change to gladness, anger passes away; but a country, once overturned, cannot be restored; the dead cannot be brought to life.
+12.18
+Wherefore it is written, the enlightened lord is circumspect, and the good general takes heed; then is the state secure, and the army victorious in battle.
+XIII. THE EMPLOYMENT OF SPIES
+13.1
+Sun the Master said: —
+13.2
+Calling 100,000 men to arms, and transporting them a hundred leagues, is such an undertaking that in one day 1,000 taels of the citizens’ and nobles’ money are spent; commotions arise within and without the state; carriers fall down exhausted on the line of march of the army; and the occupations of 700,000 homes are upset.
+13.3
+Again, for years the armies may face each other; yet the issue may depend on a single day’s victory.
+13.4
+Wherefore, by grudging slight expense in titles and salaries to spies, to remain in ignorance of the enemy’s circumstances, is to be without humanity. Such a person is no general; he is no assistance to his lord; he is no master of victory.
+13.5
+The enlightened ruler and the wise general who act, win, and are distinguished beyond the common, are informed beforehand.
+13.6
+This knowledge is not to be got by calling on gods and demons; nor does it come of past experience nor calculation. It is through men that knowledge of the enemy is gained.
+13.7
+Now the five kinds of spies are these: village spies, inner spies, converted spies, death spies, living spies.
+13.8
+If these five means be employed simultaneously, none can discover their working. This is called the Mysterious Thread: it is the Lord’s Treasure.
+13.9
+Village spies are such people of the country as give information.
+Inner spies are those of the enemy’s officials employed by us.
+Converted spies are those of the enemy’s spies in our pay.
+13.10
+Death spies are sent to misinform the enemy, and to spread false reports through our spies already in the enemy’s lines.
+13.11
+Living spies return to report.
+13.12
+In connection with the armies, spies should be treated with the greatest kindness; and in dealing out reward, they should receive the most generous treatment. All matters relating to spies are secret.
+13.13
+Without infinite capacity in the general, the employment of spies is impossible. Their treatment requires benevolence and uprightness. Except they be observed with the closest attention, the truth will not be obtained from them.
+13.14
+Wonderful indeed is the power of spies.
+13.15
+There is no occasion when they cannot be used.
+13.16
+If a secret matter be spoken of before the time is ripe, the spy who told the matter, and the man who repeated the same, should be put to death.
+13.17
+If desirous of attacking an army; of besieging a fortress; or of killing a certain person; first of all, learn the names of the general in charge; of his right-hand men; of those who introduce visitors to the Presence; of the gate keeper and the sentries. Then set the spies to watch them.
+13.18
+Seek out the enemy’s spies who come to spy on us; give them money; cause them to be lodged and cared for; and convert them to the service. Through them we are enabled to obtain spies among the enemy’s villagers and officials.
+13.19
+By means of the converted spy, we can construct a false story for the death spy to carry to the enemy.
+13.20
+It is through the converted spy that we are able to use the five varieties, to their utmost advantage; therefore he must be liberally treated.
+13.21
+In ancient times the rise to power of the province of Yin was due to Ichih, who was sent to the country of Hsia. Likewise during the foundation of the state of Chu, Luya lived among the people of Shang.
+13.22
+Wherefore, intelligent rulers and wise generals use the cleverest men as spies, and invariably acquire great merit. The spy is a necessity to the army. Upon him the movement of the army depends.`
         //Buttons to select which text to write
         const hamlet_btn = document.getElementById("hamlet")
         const guac_btn = document.getElementById("guac")
         const poem_btn = document.getElementById("poem")
+        const lipsum_btn = document.getElementById("lipsum")
+        const sun_btn = document.getElementById("sun")
 
         let source = "Choose a text to write"
         
@@ -243,10 +1015,28 @@ Wake up.`
             }
         }
 
+        function lipsum() {
+            if (source != lipsum_src) {
+                source = lipsum_src
+                pad.textContent = ""
+                count = 0
+            }
+        }
+
+        function sun() {
+            if (source != sun_src) {
+                source = sun_src
+                pad.textContent = ""
+                count = 0
+            }
+        }
+
         //Event listeners for each button
         hamlet_btn.addEventListener("click", hamlet)
         guac_btn.addEventListener("click", guac)
         poem_btn.addEventListener("click", poem)
+        lipsum_btn.addEventListener("click", lipsum)
+        sun_btn.addEventListener("click", sun)
 
         let count = 0;
 
